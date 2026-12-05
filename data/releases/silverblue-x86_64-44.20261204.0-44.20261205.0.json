@@ -1,0 +1,56 @@
+{
+  "id": "silverblue-x86_64-44.20261204.0-44.20261205.0",
+  "variant": "silverblue",
+  "arch": "x86_64",
+  "old_version": "44.20261204.0",
+  "new_version": "44.20261205.0",
+  "summary": "curl security fix (CVE-2026-92392) and OpenVPN security update.",
+  "fetched_at": "2026-12-05T08:39:35.195692+00:00",
+  "changes": [
+    {
+      "type": "upgrade",
+      "package": "curl",
+      "url": "https://packages.fedoraproject.org/pkgs/curl/",
+      "source_package": "curl",
+      "from": "8.18.0-14.fc44",
+      "to": "8.18.0-15.fc44",
+      "security": true,
+      "update_type": "security",
+      "severity": "high",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-cbf92635f9",
+      "description": "A utility for getting files from remote servers (FTP, HTTP, and others)",
+      "note": "- CVE-2026-92392 curl: curl: HTTP/2 upload Use-After-Free"
+    },
+    {
+      "type": "upgrade",
+      "package": "libcurl-minimal",
+      "url": "https://packages.fedoraproject.org/pkgs/curl/libcurl-minimal/",
+      "source_package": "curl",
+      "from": "8.18.0-14.fc44",
+      "to": "8.18.0-15.fc44",
+      "security": true,
+      "update_type": "security",
+      "severity": "high",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-cbf92635f9",
+      "description": "Conservatively configured build of libcurl for minimal installations",
+      "note": "- CVE-2026-92392 curl: curl: HTTP/2 upload Use-After-Free"
+    },
+    {
+      "type": "upgrade",
+      "package": "openvpn",
+      "url": "https://packages.fedoraproject.org/pkgs/openvpn/",
+      "source_package": "openvpn",
+      "from": "2.7.9-1.fc44",
+      "to": "2.7.10-1.fc44",
+      "security": true,
+      "update_type": "security",
+      "severity": "high",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-4d5360c085",
+      "description": "A full-featured TLS VPN solution",
+      "note": "Update to upstream 2.7.10 release"
+    }
+  ]
+}
