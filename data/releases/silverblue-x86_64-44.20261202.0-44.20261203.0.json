@@ -1,0 +1,71 @@
+{
+  "id": "silverblue-x86_64-44.20261202.0-44.20261203.0",
+  "variant": "silverblue",
+  "arch": "x86_64",
+  "old_version": "44.20261202.0",
+  "new_version": "44.20261203.0",
+  "summary": "TPM2 software stack security fix and AV1 decoder crash fixes.",
+  "fetched_at": "2026-12-03T15:26:34.700432+00:00",
+  "changes": [
+    {
+      "type": "upgrade",
+      "package": "libdav1d",
+      "url": "https://packages.fedoraproject.org/pkgs/dav1d/libdav1d/",
+      "source_package": "dav1d",
+      "from": "1.5.4-1.fc44",
+      "to": "1.5.5-1.fc44",
+      "security": false,
+      "update_type": "bugfix",
+      "severity": "unspecified",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-36de2151d3",
+      "description": "Library files for dav1d",
+      "note": "dav1d 1.5.5 is a minor release of dav1d, focused on a lot of small optimizations and on maintenance, fixes crashes, errors and leaks. The optimizations are impacting SSE, AVX2, ARM64 and RISC-V and even the C versions.\n\nhttps://code.videolan.org/videolan/dav1d/-/tags/1.5.5"
+    },
+    {
+      "type": "upgrade",
+      "package": "rpm-sequoia",
+      "url": "https://packages.fedoraproject.org/pkgs/rpm-sequoia/",
+      "source_package": null,
+      "from": "1.10.3-1.fc44",
+      "to": "1.10.3-2.fc44",
+      "security": false,
+      "update_type": null,
+      "severity": null,
+      "cves": null,
+      "bodhi_url": null,
+      "description": "Implementation of the RPM PGP interface using Sequoia",
+      "note": null
+    },
+    {
+      "type": "upgrade",
+      "package": "tpm2-tss",
+      "url": "https://packages.fedoraproject.org/pkgs/tpm2-tss/",
+      "source_package": "tpm2-tss",
+      "from": "4.1.6-1.fc44",
+      "to": "4.1.7-1.fc44",
+      "security": true,
+      "update_type": "security",
+      "severity": "medium",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-fc080783c3",
+      "description": "TPM2.0 Software Stack",
+      "note": "Update to 4.1.7"
+    },
+    {
+      "type": "upgrade",
+      "package": "tpm2-tss-fapi",
+      "url": "https://packages.fedoraproject.org/pkgs/tpm2-tss/tpm2-tss-fapi/",
+      "source_package": "tpm2-tss",
+      "from": "4.1.6-1.fc44",
+      "to": "4.1.7-1.fc44",
+      "security": true,
+      "update_type": "security",
+      "severity": "medium",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-fc080783c3",
+      "description": "High-level TPM2.0 Software Stack",
+      "note": "Update to 4.1.7"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>diffedora</title>
+  <style>
+    :root {
+      --bg:    #1a1a1a;
+      --fg:    #cccccc;
+      --cyan:  #4ec9b0;
+      --red:   #f14c4c;
+      --green: #4ec94e;
+      --dim:   #666666;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, monospace;
+      font-size: 14px;
+      line-height: 1.6;
+      padding: 2.5rem 2rem;
+    }
+    main    { max-width: 480px; margin: 0 auto; }
+    header  { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2rem; }
+    h1      { font-size: 1.05em; }
+    nav     { font-size: 0.95em; }
+    nav a        { color: var(--dim); text-decoration: none; font-weight: bold; }
+    nav a:hover  { text-decoration: none; }
+    nav a.active { color: var(--fg); }
+    nav a:not(.active):hover { color: var(--cyan); text-decoration: none; }
+    article { margin-bottom: 1.75rem; }
+    h2      { color: var(--cyan); font-size: 1em; font-weight: bold; margin-bottom: 0.2rem; }
+    h2 small { color: var(--dim); font-weight: normal; }
+    em      { display: block; margin-bottom: 0.6rem; }
+    ul      { list-style: none; padding-left: 2ch; }
+    li      { line-height: 1.5; }
+    a:hover    { text-decoration: underline; }
+    ul a       { color: var(--fg); font-weight: bold; text-decoration: none; }
+    em a       { color: inherit; text-decoration: none; }
+    small a    { color: var(--dim); font-weight: normal; }
+    small a:hover { color: #999; text-decoration: none; }
+    strong  { color: var(--red); }
+    b       { color: var(--green); }
+    small   { font-size: 1em; color: var(--dim); }
+    .cyan   { color: var(--cyan); }
+    .dim    { color: var(--dim); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><span class="cyan">diff</span>edora</h1>
+      <nav><a class="active" href="index.html">Silverblue</a> · <a href="coreos.html">CoreOS</a></nav>
+    </header>
+  <article>
+    <h2>44.20261219.0  <small>(14 changes)</small></h2>
+    <em>NetworkManager, shadow-utils, and CD-ROM library security fixes (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150246">CVE-2026-150246</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132787">CVE-2026-132787</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-135229">CVE-2026-135229</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146825">CVE-2026-146825</a>) plus locale data and packet capture updates.</em>
+    <ul>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/NetworkManager/">NetworkManager</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b9b5b87">1.56.1-2 → 1.56.1-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/NetworkManager/NetworkManager-adsl/">NetworkManager-adsl</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b9b5b87">1.56.1-2 → 1.56.1-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/NetworkManager/NetworkManager-bluetooth/">NetworkManager-bluetooth</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b9b5b87">1.56.1-2 → 1.56.1-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/NetworkManager/NetworkManager-config-connectivity-fedora/">NetworkManager-config-connectivity-fedora</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b9b5b87">1.56.1-2 → 1.56.1-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/NetworkManager/NetworkManager-libnm/">NetworkManager-libnm</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b9b5b87">1.56.1-2 → 1.56.1-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/NetworkManager/NetworkManager-ppp/">NetworkManager-ppp</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b9b5b87">1.56.1-2 → 1.56.1-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/NetworkManager/NetworkManager-wifi/">NetworkManager-wifi</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b9b5b87">1.56.1-2 → 1.56.1-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/NetworkManager/NetworkManager-wwan/">NetworkManager-wwan</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b9b5b87">1.56.1-2 → 1.56.1-3</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/langtable/">langtable</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-72e084f6a7">0.0.71 → 0.0.72</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/libcdio/">libcdio</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-780371af44">2.3.0-1 → 2.3.0-2</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libpcap/">libpcap</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-2cdd8480ea">1.10.7 → 1.11.1</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/langtable/python3-langtable/">python3-langtable</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-72e084f6a7">0.0.71 → 0.0.72</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/shadow-utils/">shadow-utils</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-6b1e6c7c9e">4.19.0 → 4.19.5</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/shadow-utils/shadow-utils-subid/">shadow-utils-subid</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-6b1e6c7c9e">4.19.0 → 4.19.5</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261218.0  <small>(19 changes)</small></h2>
+    <em>sudo security fix (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149763">CVE-2026-149763</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-150135">CVE-2026-150135</a>), expat high-severity security fix, printer driver and print filter bug fixes, NSS, SDL3, bootc, and ImageMagick updates.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/ImageMagick/">ImageMagick</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-0e34ca9574">7.1.2.36 → 7.1.2.38</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/ImageMagick/ImageMagick-libs/">ImageMagick-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-0e34ca9574">7.1.2.36 → 7.1.2.38</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/SDL3/">SDL3</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b47dadf7a9">3.4.20 → 3.4.22</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/bootc/">bootc</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-eb7b326734">1.17.1 → 1.17.6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/expat/">expat</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-64aa869942">2.9.0 → 2.11.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gutenprint/">gutenprint</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-e76b7f754b">5.3.5-9 → 5.3.5-10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gutenprint/gutenprint-cups/">gutenprint-cups</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-e76b7f754b">5.3.5-9 → 5.3.5-10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gutenprint/gutenprint-libs/">gutenprint-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-e76b7f754b">5.3.5-9 → 5.3.5-10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libcdio-paranoia/">libcdio-paranoia</a>  <small>10.2+2.0.2-6 → 10.2+2.0.2-8</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libcupsfilters/">libcupsfilters</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-175ffe90d6">2.1.1-10 → 2.1.1-11</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/nspr/">nspr</a>  <small>4.41.0-1 → 4.41.0-2</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/">nss</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b168af5bfd">3.134.0 → 3.135.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/nss-softokn/">nss-softokn</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b168af5bfd">3.134.0 → 3.135.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/nss-softokn-freebl/">nss-softokn-freebl</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b168af5bfd">3.134.0 → 3.135.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/nss-sysinit/">nss-sysinit</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b168af5bfd">3.134.0 → 3.135.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/nss-util/">nss-util</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b168af5bfd">3.134.0 → 3.135.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/sudo/">sudo</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-36da756b5b">1.9.17-10.p2 → 1.9.17-11.p2</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/sudo/sudo-python-plugin/">sudo-python-plugin</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-36da756b5b">1.9.17-10.p2 → 1.9.17-11.p2</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/which/">which</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-92ae7c0f23">2.25 → 2.26</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261217.0  <small>(15 changes)</small></h2>
+    <em>polkit, DNF5 package manager, glibc, and Python security fixes (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144748">CVE-2026-144748</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144981">CVE-2026-144981</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136270">CVE-2026-136270</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121757">CVE-2026-121757</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115819">CVE-2026-115819</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-100290">CVE-2026-100290</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-84">CVE-2026-84</a></em>
+    <ul>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dnf5/dnf5daemon-server/">dnf5daemon-server</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-09fb7171e0">5.4.9.0 → 5.4.10.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dnf5/dnf5daemon-server-polkit/">dnf5daemon-server-polkit</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-09fb7171e0">5.4.9.0 → 5.4.10.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/glibc/">glibc</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-88969246c3">2.43-9 → 2.43-10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/glibc/glibc-all-langpacks/">glibc-all-langpacks</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-88969246c3">2.43-9 → 2.43-10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/glibc/glibc-common/">glibc-common</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-88969246c3">2.43-9 → 2.43-10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/glibc/glibc-gconv-extra/">glibc-gconv-extra</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-88969246c3">2.43-9 → 2.43-10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dnf5/libdnf5/">libdnf5</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-09fb7171e0">5.4.9.0 → 5.4.10.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dnf5/libdnf5-cli/">libdnf5-cli</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-09fb7171e0">5.4.9.0 → 5.4.10.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dnf5/libdnf5-plugin-appstream/">libdnf5-plugin-appstream</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-09fb7171e0">5.4.9.0 → 5.4.10.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dnf5/libdnf5-plugin-systemd-inhibit/">libdnf5-plugin-systemd-inhibit</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-09fb7171e0">5.4.9.0 → 5.4.10.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/polkit/">polkit</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-22f1258cfe">127-2.fc44.2 → 127-2.fc44.3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/polkit/polkit-libs/">polkit-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-22f1258cfe">127-2.fc44.2 → 127-2.fc44.3</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/python-unversioned-command/">python-unversioned-command</a>  <small>3.14.10 → 3.14.11</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/python3/">python3</a>  <small>3.14.10 → 3.14.11</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/python3-libs/">python3-libs</a>  <small>3.14.10 → 3.14.11</small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261216.0  <small>(29 changes)</small></h2>
+    <em>Kernel 7.3.9, Mesa 26.3.2, GStreamer bug fixes, and CUPS security update.</em>
+    <ul>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups/">cups</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-c54089fb98">2.4.20 → 2.4.21</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups/cups-client/">cups-client</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-c54089fb98">2.4.20 → 2.4.21</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups/cups-filesystem/">cups-filesystem</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-c54089fb98">2.4.20 → 2.4.21</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups/cups-ipptool/">cups-ipptool</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-c54089fb98">2.4.20 → 2.4.21</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups/cups-libs/">cups-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-c54089fb98">2.4.20 → 2.4.21</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gst-editing-services/">gst-editing-services</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-601ffbe751">1.28.9 → 1.28.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gstreamer1/">gstreamer1</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-601ffbe751">1.28.9 → 1.28.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gstreamer1-plugin-libav/">gstreamer1-plugin-libav</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-601ffbe751">1.28.9 → 1.28.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gstreamer1-plugins-bad-free/">gstreamer1-plugins-bad-free</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-601ffbe751">1.28.9 → 1.28.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gstreamer1-plugins-bad-free/gstreamer1-plugins-bad-free-libs/">gstreamer1-plugins-bad-free-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-601ffbe751">1.28.9 → 1.28.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gstreamer1-plugins-base/">gstreamer1-plugins-base</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-601ffbe751">1.28.9 → 1.28.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gstreamer1-plugins-good/">gstreamer1-plugins-good</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-601ffbe751">1.28.9 → 1.28.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gstreamer1-plugins-good/gstreamer1-plugins-good-qt/">gstreamer1-plugins-good-qt</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-601ffbe751">1.28.9 → 1.28.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gstreamer1-plugins-good/gstreamer1-plugins-good-qt6/">gstreamer1-plugins-good-qt6</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-601ffbe751">1.28.9 → 1.28.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gstreamer1-plugins-ugly-free/">gstreamer1-plugins-ugly-free</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-601ffbe751">1.28.9 → 1.28.10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/">kernel</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b3917496d0">7.3.8 → 7.3.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-core/">kernel-core</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b3917496d0">7.3.8 → 7.3.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-modules/">kernel-modules</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b3917496d0">7.3.8 → 7.3.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-modules-core/">kernel-modules-core</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b3917496d0">7.3.8 → 7.3.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-modules-extra/">kernel-modules-extra</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b3917496d0">7.3.8 → 7.3.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-tools/">kernel-tools</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b3917496d0">7.3.8 → 7.3.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-tools-libs/">kernel-tools-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b3917496d0">7.3.8 → 7.3.9</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-dri-drivers/">mesa-dri-drivers</a>  <small>26.2.8 → 26.3.2</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-filesystem/">mesa-filesystem</a>  <small>26.2.8 → 26.3.2</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-libEGL/">mesa-libEGL</a>  <small>26.2.8 → 26.3.2</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-libGL/">mesa-libGL</a>  <small>26.2.8 → 26.3.2</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-libgbm/">mesa-libgbm</a>  <small>26.2.8 → 26.3.2</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-vulkan-drivers/">mesa-vulkan-drivers</a>  <small>26.2.8 → 26.3.2</small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/python3-perf/">python3-perf</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b3917496d0">7.3.8 → 7.3.9</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261215.0  <small>(16 changes)</small></h2>
+    <em>Samba security fixes (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-110538">CVE-2026-110538</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120972">CVE-2026-120972</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-126983">CVE-2026-126983</a>, and more), audit TLS bug fix, and Toolbx enhancements.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/audit/">audit</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-db4ea39613">4.2.1 → 4.2.2</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/audit/audit-libs/">audit-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-db4ea39613">4.2.1 → 4.2.2</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/audit/audit-rules/">audit-rules</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-db4ea39613">4.2.1 → 4.2.2</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libcap-ng/">libcap-ng</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-f392c7480a">0.9.6 → 1.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libcap-ng/libcap-ng-python3/">libcap-ng-python3</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-f392c7480a">0.9.6 → 1.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/libldb/">libldb</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-58457c46d9">4.24.9 → 4.24.10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/libsmbclient/">libsmbclient</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-58457c46d9">4.24.9 → 4.24.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libtirpc/">libtirpc</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-5c2ba9e1f2">1.3.8-0 → 1.3.8-0.rc1</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/libwbclient/">libwbclient</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-58457c46d9">4.24.9 → 4.24.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/audit/python3-audit/">python3-audit</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-db4ea39613">4.2.1 → 4.2.2</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/samba-client/">samba-client</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-58457c46d9">4.24.9 → 4.24.10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/samba-client-libs/">samba-client-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-58457c46d9">4.24.9 → 4.24.10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/samba-common/">samba-common</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-58457c46d9">4.24.9 → 4.24.10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/samba-core-libs/">samba-core-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-58457c46d9">4.24.9 → 4.24.10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/samba-ndr-libs/">samba-ndr-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-58457c46d9">4.24.9 → 4.24.10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/toolbox/">toolbox</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-6367f88a00">0.3 → 0.4</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261214.0  <small>(7 changes)</small></h2>
+    <em>Intel Low Power Mode Daemon, KDE Frameworks 6.33, vim, and JPEG XR library updates.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/intel-lpmd/">intel-lpmd</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-734e6169e7">0.1.0^git20260608.40d18a6 → 0.1.1</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kf6-filesystem/">kf6-filesystem</a>  <small>6.32.0 → 6.33.0</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kf6-karchive/">kf6-karchive</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-67af3001bf">6.32.0 → 6.33.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kf6-kimageformats/">kf6-kimageformats</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-67af3001bf">6.32.0 → 6.33.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/vim-data/">vim-data</a>  <small>9.2.1302 → 9.2.1514</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/vim-minimal/">vim-minimal</a>  <small>9.2.1302 → 9.2.1514</small></li>
+    <li><b>[New!]</b> <a href="https://packages.fedoraproject.org/pkgs/jxrlib-1.4.7-2.fc44.x86_64/">jxrlib-1.4.7-2.fc44.x86_64</a>  <small></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261213.0  <small>(10 changes)</small></h2>
+    <em>D-Bus security fix (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143951">CVE-2026-143951</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143952">CVE-2026-143952</a>), Unbound DNS security fixes (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-129515">CVE-2026-129515</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133557">CVE-2026-133557</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133569">CVE-2026-133569</a>, and more), system tuning daemon security fix, OCR library bug fix, and compression library performance improvements.</em>
+    <ul>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dbus/">dbus</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-ecd87a4f27">1.16.4 → 1.16.6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dbus/dbus-common/">dbus-common</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-ecd87a4f27">1.16.4 → 1.16.6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dbus/dbus-libs/">dbus-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-ecd87a4f27">1.16.4 → 1.16.6</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libdeflate/">libdeflate</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-6edfc7a7d7">1.26 → 1.27</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/tesseract/tesseract-common/">tesseract-common</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-c2964268f9">5.5.4 → 5.5.5</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/tesseract/tesseract-libs/">tesseract-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-c2964268f9">5.5.4 → 5.5.5</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/tuned/">tuned</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b4f0bfef6a">2.28.0 → 2.29.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/tuned/tuned-ppd/">tuned-ppd</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b4f0bfef6a">2.28.0 → 2.29.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/unbound/unbound-anchor/">unbound-anchor</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b9a5b03bec">1.26.2 → 1.26.3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/unbound/unbound-libs/">unbound-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-b9a5b03bec">1.26.2 → 1.26.3</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261212.0  <small>(13 changes)</small></h2>
+    <em>dnsmasq security fix, Qt 6.11.3 security and bug fixes, hardware ID and GPG key updates, wpa_supplicant update.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/distribution-gpg-keys/">distribution-gpg-keys</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-c9d00e1566">1.124 → 1.125</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dnsmasq/">dnsmasq</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-69d5de8065">2.92rel2-9 → 2.92rel2-10</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/hwdata/">hwdata</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-7bf9b5958c">0.413 → 0.414</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/qt6-filesystem/">qt6-filesystem</a>  <small>6.11.2 → 6.11.3</small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qtbase/">qt6-qtbase</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-37e46be440">6.11.2 → 6.11.3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qtbase/qt6-qtbase-common/">qt6-qtbase-common</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-37e46be440">6.11.2 → 6.11.3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qtbase/qt6-qtbase-gui/">qt6-qtbase-gui</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-37e46be440">6.11.2 → 6.11.3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qtdeclarative/">qt6-qtdeclarative</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-37e46be440">6.11.2 → 6.11.3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qtsvg/">qt6-qtsvg</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-37e46be440">6.11.2 → 6.11.3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qttranslations/">qt6-qttranslations</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-37e46be440">6.11.2 → 6.11.3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qtwayland/">qt6-qtwayland</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-37e46be440">6.11.2 → 6.11.3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qtwayland/qt6-qtwayland-adwaita-decoration/">qt6-qtwayland-adwaita-decoration</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-37e46be440">6.11.2 → 6.11.3</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/wpa_supplicant/">wpa_supplicant</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-07b14c1151">2.11 → 2.12.1</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261211.0  <small>(11 changes)</small></h2>
+    <em>podman, skopeo, buildah, and FFmpeg updates.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/buildah/">buildah</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-f1fb7e6f91">1.43.5 → 1.43.6</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/ffmpeg-free/">ffmpeg-free</a>  <small>8.1.3 → 8.1.4</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libavcodec-free/">libavcodec-free</a>  <small>8.1.3 → 8.1.4</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libavdevice-free/">libavdevice-free</a>  <small>8.1.3 → 8.1.4</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libavfilter-free/">libavfilter-free</a>  <small>8.1.3 → 8.1.4</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libavformat-free/">libavformat-free</a>  <small>8.1.3 → 8.1.4</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libavutil-free/">libavutil-free</a>  <small>8.1.3 → 8.1.4</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libswresample-free/">libswresample-free</a>  <small>8.1.3 → 8.1.4</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libswscale-free/">libswscale-free</a>  <small>8.1.3 → 8.1.4</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/podman/">podman</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-f1fb7e6f91">5.8.9 → 5.8.11</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/skopeo/">skopeo</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-f1fb7e6f91">1.22.3 → 1.22.4</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261210.0  <small>(6 changes)</small></h2>
+    <em>curl security fixes (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86410">CVE-2026-86410</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86414">CVE-2026-86414</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-92390">CVE-2026-92390</a>), Firefox 162.0, and input method improvements.</em>
+    <ul>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/curl/">curl</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-3ba6e77d46">8.18.0-16 → 8.18.0-17</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/firefox/">firefox</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-5c811dd9f6">161.0 → 162.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/firefox/firefox-langpacks/">firefox-langpacks</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-5c811dd9f6">161.0 → 162.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/ibus-typing-booster/">ibus-typing-booster</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-5c24b3a069">2.31.3 → 2.31.6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/curl/libcurl-minimal/">libcurl-minimal</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-3ba6e77d46">8.18.0-16 → 8.18.0-17</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/m17n-db/">m17n-db</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-065996a346">1.8.19 → 1.8.20</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261209.0  <small>(8 changes)</small></h2>
+    <em>open-vm-tools security fix, GNOME Software bug fixes, and accessibility library updates.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/at-spi2-core/at-spi2-atk/">at-spi2-atk</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-fee883e3b3">2.60.7 → 2.60.8</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/at-spi2-core/">at-spi2-core</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-fee883e3b3">2.60.7 → 2.60.8</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/at-spi2-core/atk/">atk</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-fee883e3b3">2.60.7 → 2.60.8</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gnome-software/">gnome-software</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-fd4175c21e">50.4-1 → 50.4-2</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gnome-software/gnome-software-rpm-ostree/">gnome-software-rpm-ostree</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-fd4175c21e">50.4-1 → 50.4-2</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libgtop2/">libgtop2</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a13eaa1a25">2.41.3 → 2.41.4</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/open-vm-tools/">open-vm-tools</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-30fb655934">13.1.0 → 13.1.10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/open-vm-tools/open-vm-tools-desktop/">open-vm-tools-desktop</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-30fb655934">13.1.0 → 13.1.10</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261208.0  <small>(70 changes)</small></h2>
+    <em>Kernel 7.3.8, CUPS security fixes, GNOME Control Center 50.5, and printer driver rebuilds.</em>
+    <ul>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/c2esp/">c2esp</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.7-37 → 2.7-39</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups/">cups</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.4.19 → 2.4.20</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups-browsed/">cups-browsed</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.1.1-7 → 2.1.1-9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups/cups-client/">cups-client</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.4.19 → 2.4.20</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups/cups-filesystem/">cups-filesystem</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.4.19 → 2.4.20</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups-filters/">cups-filters</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.0.1-17 → 2.0.1-18</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups-filters/cups-filters-driverless/">cups-filters-driverless</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.0.1-17 → 2.0.1-18</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups/cups-ipptool/">cups-ipptool</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.4.19 → 2.4.20</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups/cups-libs/">cups-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.4.19 → 2.4.20</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/cups-pk-helper/">cups-pk-helper</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">0.2.7-12 → 0.2.7-13</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/dymo-cups-drivers/">dymo-cups-drivers</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">1.4.0.5-25 → 1.4.0.5-27</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/fedora-release/fedora-release-common/">fedora-release-common</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-ea1cffcee7">44-18 → 44-19</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/fedora-release/fedora-release-identity-silverblue/">fedora-release-identity-silverblue</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-ea1cffcee7">44-18 → 44-19</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/fedora-release/fedora-release-ostree-desktop/">fedora-release-ostree-desktop</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-ea1cffcee7">44-18 → 44-19</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/fedora-release/fedora-release-silverblue/">fedora-release-silverblue</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-ea1cffcee7">44-18 → 44-19</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/freerdp/freerdp-libs/">freerdp-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">3.33.1 → 3.34.1</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/ghostscript/">ghostscript</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">10.06.0-4 → 10.06.0-5</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/ghostscript/ghostscript-tools-fontutils/">ghostscript-tools-fontutils</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">10.06.0-4 → 10.06.0-5</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/ghostscript/ghostscript-tools-printing/">ghostscript-tools-printing</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">10.06.0-4 → 10.06.0-5</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/gnome-control-center/">gnome-control-center</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">50.4 → 50.5</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/gnome-control-center/gnome-control-center-filesystem/">gnome-control-center-filesystem</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">50.4 → 50.5</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/gnome-settings-daemon/">gnome-settings-daemon</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">50.1-1 → 50.1-2</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/gtk3/gtk-update-icon-cache/">gtk-update-icon-cache</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">3.24.52-2 → 3.24.52-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/gtk3/">gtk3</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">3.24.52-2 → 3.24.52-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/gtk4/">gtk4</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">4.22.5-2 → 4.22.5-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/gutenprint/">gutenprint</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">5.3.5-7 → 5.3.5-9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/gutenprint/gutenprint-cups/">gutenprint-cups</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">5.3.5-7 → 5.3.5-9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/gutenprint/gutenprint-libs/">gutenprint-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">5.3.5-7 → 5.3.5-9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/hplip/">hplip</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">3.26.6-2 → 3.26.6-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/hplip/hplip-common/">hplip-common</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">3.26.6-2 → 3.26.6-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/hplip/hplip-libs/">hplip-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">3.26.6-2 → 3.26.6-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/">kernel</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-908c5cb9c1">7.3.7 → 7.3.8</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-core/">kernel-core</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-908c5cb9c1">7.3.7 → 7.3.8</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-modules/">kernel-modules</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-908c5cb9c1">7.3.7 → 7.3.8</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-modules-core/">kernel-modules-core</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-908c5cb9c1">7.3.7 → 7.3.8</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-modules-extra/">kernel-modules-extra</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-908c5cb9c1">7.3.7 → 7.3.8</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-tools/">kernel-tools</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-908c5cb9c1">7.3.7 → 7.3.8</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-tools-libs/">kernel-tools-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-908c5cb9c1">7.3.7 → 7.3.8</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/libcupsfilters/">libcupsfilters</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.1.1-9 → 2.1.1-10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/ghostscript/libgs/">libgs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">10.06.0-4 → 10.06.0-5</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/libldb/">libldb</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">4.24.7 → 4.24.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/libppd/">libppd</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.1.1-3 → 2.1.1-6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/hplip/libsane-hpaio/">libsane-hpaio</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">3.26.6-2 → 3.26.6-3</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/libsmbclient/">libsmbclient</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">4.24.7 → 4.24.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/libtalloc/">libtalloc</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.4.4 → 2.5.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/libtevent/">libtevent</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">0.17.1 → 0.17.4</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/libwbclient/">libwbclient</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">4.24.7 → 4.24.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/freerdp/libwinpr/">libwinpr</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">3.33.1 → 3.34.1</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/paps/">paps</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">0.8.0-15 → 0.8.0-16</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/printer-driver-brlaser/">printer-driver-brlaser</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">6.2.7 → 6.2.8</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/ptouch-driver/">ptouch-driver</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">1.7.1-3 → 1.7.1-5</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/python3-cups/">python3-cups</a>  <small>2.0.4-8 → 2.0.4-12</small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/kernel/python3-perf/">python3-perf</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-908c5cb9c1">7.3.7 → 7.3.8</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt5-qtbase/">qt5-qtbase</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">5.15.18-3 → 5.15.18-4</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt5-qtbase/qt5-qtbase-common/">qt5-qtbase-common</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">5.15.18-3 → 5.15.18-4</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt5-qtbase/qt5-qtbase-gui/">qt5-qtbase-gui</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">5.15.18-3 → 5.15.18-4</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qtbase/">qt6-qtbase</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">6.11.2-3 → 6.11.2-4</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qtbase/qt6-qtbase-common/">qt6-qtbase-common</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">6.11.2-3 → 6.11.2-4</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/qt6-qtbase/qt6-qtbase-gui/">qt6-qtbase-gui</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">6.11.2-3 → 6.11.2-4</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/samba-client/">samba-client</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">4.24.7 → 4.24.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/samba-client-libs/">samba-client-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">4.24.7 → 4.24.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/samba-common/">samba-common</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">4.24.7 → 4.24.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/samba-core-libs/">samba-core-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">4.24.7 → 4.24.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/samba/samba-ndr-libs/">samba-ndr-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">4.24.7 → 4.24.9</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/selinux-policy/">selinux-policy</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-eea573328e">44.12 → 44.13</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/selinux-policy/selinux-policy-targeted/">selinux-policy-targeted</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-eea573328e">44.12 → 44.13</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/splix/">splix</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">2.0.1-6 → 2.0.1-8</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/system-config-printer/system-config-printer-libs/">system-config-printer-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">1.5.18-20 → 1.5.18-21</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/system-config-printer/system-config-printer-udev/">system-config-printer-udev</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-32822a35da">1.5.18-20 → 1.5.18-21</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/uresourced/">uresourced</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-8c96aabff2">0.5.4 → 0.5.6</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261207.0  <small>(8 changes)</small></h2>
+    <em>curl security fix (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-92388">CVE-2026-92388</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86409">CVE-2026-86409</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86412">CVE-2026-86412</a>, and more) and DNF5 package manager improvements.</em>
+    <ul>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/curl/">curl</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a275b9fb03">8.18.0-15 → 8.18.0-16</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/dnf5/dnf5daemon-server/">dnf5daemon-server</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a8e3e4d205">5.4.8.0 → 5.4.9.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/dnf5/dnf5daemon-server-polkit/">dnf5daemon-server-polkit</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a8e3e4d205">5.4.8.0 → 5.4.9.0</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/curl/libcurl-minimal/">libcurl-minimal</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a275b9fb03">8.18.0-15 → 8.18.0-16</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/dnf5/libdnf5/">libdnf5</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a8e3e4d205">5.4.8.0 → 5.4.9.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/dnf5/libdnf5-cli/">libdnf5-cli</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a8e3e4d205">5.4.8.0 → 5.4.9.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/dnf5/libdnf5-plugin-appstream/">libdnf5-plugin-appstream</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a8e3e4d205">5.4.8.0 → 5.4.9.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/dnf5/libdnf5-plugin-systemd-inhibit/">libdnf5-plugin-systemd-inhibit</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a8e3e4d205">5.4.8.0 → 5.4.9.0</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261206.0  <small>(11 changes)</small></h2>
+    <em>Kernel 7.3.7, GnuTLS security fixes, and cue sheet parser library update.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gnutls/">gnutls</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-93612be914">3.8.13 → 3.8.14</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gnutls/gnutls-dane/">gnutls-dane</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-93612be914">3.8.13 → 3.8.14</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kernel/">kernel</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b7ac88c">7.3.6 → 7.3.7</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-core/">kernel-core</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b7ac88c">7.3.6 → 7.3.7</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-modules/">kernel-modules</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b7ac88c">7.3.6 → 7.3.7</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-modules-core/">kernel-modules-core</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b7ac88c">7.3.6 → 7.3.7</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-modules-extra/">kernel-modules-extra</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b7ac88c">7.3.6 → 7.3.7</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-tools/">kernel-tools</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b7ac88c">7.3.6 → 7.3.7</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kernel/kernel-tools-libs/">kernel-tools-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b7ac88c">7.3.6 → 7.3.7</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/libcue/">libcue</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-02f77e6417">2.3.0 → 2.4.4</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/kernel/python3-perf/">python3-perf</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-d88b7ac88c">7.3.6 → 7.3.7</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261205.0  <small>(3 changes)</small></h2>
+    <em>curl security fix (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-92392">CVE-2026-92392</a>) and OpenVPN security update.</em>
+    <ul>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/curl/">curl</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-cbf92635f9">8.18.0-14 → 8.18.0-15</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/curl/libcurl-minimal/">libcurl-minimal</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-cbf92635f9">8.18.0-14 → 8.18.0-15</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/openvpn/">openvpn</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-4d5360c085">2.7.9 → 2.7.10</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261204.0  <small>(4 changes)</small></h2>
+    <em>GnuPG Made Easy security fix (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-129975">CVE-2026-129975</a>), librepo signature download bug fix, and distribution GPG keys update.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/distribution-gpg-keys/">distribution-gpg-keys</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-cf3d8129ff">1.123 → 1.124</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/gpgme/">gpgme</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-8c43d2932a">2.0.1-5 → 2.0.1-6</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gpgmepp/">gpgmepp</a>  <small>2.0.1-5 → 2.0.1-6</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/librepo/">librepo</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-db9482e336">1.22.0 → 1.22.1</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261203.0  <small>(4 changes)</small></h2>
+    <em>TPM2 software stack security fix and AV1 decoder crash fixes.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/dav1d/libdav1d/">libdav1d</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-36de2151d3">1.5.4 → 1.5.5</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/rpm-sequoia/">rpm-sequoia</a>  <small>1.10.3-1 → 1.10.3-2</small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/tpm2-tss/">tpm2-tss</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-fc080783c3">4.1.6 → 4.1.7</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/tpm2-tss/tpm2-tss-fapi/">tpm2-tss-fapi</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-fc080783c3">4.1.6 → 4.1.7</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261202.0  <small>(23 changes)</small></h2>
+    <em>Flatpak security fixes (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133842">CVE-2026-133842</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133845">CVE-2026-133845</a>), X.Org font library fixes (<a href="https://nvd.nist.gov/vuln/detail/CVE-2026-109908">CVE-2026-109908</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-109909">CVE-2026-109909</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-109920">CVE-2026-109920</a>), fontconfig, GNOME Structured File library, p11-kit, Mesa 26.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/cryptsetup/">cryptsetup</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-145ba3f1a0">2.8.8 → 2.8.9</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/cryptsetup/cryptsetup-libs/">cryptsetup-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-145ba3f1a0">2.8.8 → 2.8.9</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/flatpak/">flatpak</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-333e4d33d7">1.18.4 → 1.18.6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/flatpak/flatpak-libs/">flatpak-libs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-333e4d33d7">1.18.4 → 1.18.6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/flatpak/flatpak-selinux/">flatpak-selinux</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-333e4d33d7">1.18.4 → 1.18.6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/flatpak/flatpak-session-helper/">flatpak-session-helper</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-333e4d33d7">1.18.4 → 1.18.6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/fontconfig/">fontconfig</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-dda4740d3a">2.17.0-4 → 2.17.0-5</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gnome-user-docs/">gnome-user-docs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a7b48483b7">50.5 → 50.7</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/krb5-libs/">krb5-libs</a>  <small>1.22.2 → 1.22.3</small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/libXfont2/">libXfont2</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-1ad0c7558d">2.0.9 → 2.0.10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/libfontenc/">libfontenc</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-e760aba245">1.1.8 → 1.1.10</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/libgsf/">libgsf</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-f0f3dc1091">1.14.60 → 1.14.61</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/m17n-db/">m17n-db</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-503cba8781">1.8.18 → 1.8.19</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-dri-drivers/">mesa-dri-drivers</a>  <small>26.2.7 → 26.2.8</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-filesystem/">mesa-filesystem</a>  <small>26.2.7 → 26.2.8</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-libEGL/">mesa-libEGL</a>  <small>26.2.7 → 26.2.8</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-libGL/">mesa-libGL</a>  <small>26.2.7 → 26.2.8</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-libgbm/">mesa-libgbm</a>  <small>26.2.7 → 26.2.8</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mesa-vulkan-drivers/">mesa-vulkan-drivers</a>  <small>26.2.7 → 26.2.8</small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/p11-kit/">p11-kit</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a9f2959d82">0.26.5 → 0.26.6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/p11-kit/p11-kit-server/">p11-kit-server</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a9f2959d82">0.26.5 → 0.26.6</a></small></li>
+    <li><strong>[!]</strong> <a href="https://packages.fedoraproject.org/pkgs/p11-kit/p11-kit-trust/">p11-kit-trust</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-a9f2959d82">0.26.5 → 0.26.6</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/python3-pillow/">python3-pillow</a>  <small>12.3.0-7 → 12.3.0-8</small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261201.0  <small>(6 changes)</small></h2>
+    <em>Network Security Services (NSS) 3.134 and Netscape Portable Runtime (NSPR) updates, libjar removed.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/nspr/">nspr</a>  <small>4.39.0 → 4.41.0</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/">nss</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-7fab97ef7c">3.133.0 → 3.134.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/nss-softokn/">nss-softokn</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-7fab97ef7c">3.133.0 → 3.134.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/nss-softokn-freebl/">nss-softokn-freebl</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-7fab97ef7c">3.133.0 → 3.134.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/nss-sysinit/">nss-sysinit</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-7fab97ef7c">3.133.0 → 3.134.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/nss/nss-util/">nss-util</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-7fab97ef7c">3.133.0 → 3.134.0</a></small></li>
+    </ul>
+  </article>
+  <article>
+    <h2>44.20261130.0  <small>(6 changes)</small></h2>
+    <em>exFAT utilities bug fix, SpiderMonkey update, GNOME JavaScript bindings rebuild, and Python 3 minor update.</em>
+    <ul>
+    <li><a href="https://packages.fedoraproject.org/pkgs/exfatprogs/">exfatprogs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-5c32f11501">1.4.4 → 1.4.5</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/gjs/">gjs</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-2048efceeb">1.88.1-2 → 1.88.1-3</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/mozjs140/">mozjs140</a>  <small><a href="https://bodhi.fedoraproject.org/updates/FEDORA-2026-2048efceeb">140.13.0 → 140.17.0</a></small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/python-unversioned-command/">python-unversioned-command</a>  <small>3.14.10-1 → 3.14.10-2</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/python3/">python3</a>  <small>3.14.10-1 → 3.14.10-2</small></li>
+    <li><a href="https://packages.fedoraproject.org/pkgs/python3-libs/">python3-libs</a>  <small>3.14.10-1 → 3.14.10-2</small></li>
+    </ul>
+  </article>
+  </main>
+</body>
+</html>
