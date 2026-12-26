@@ -1,0 +1,41 @@
+{
+  "id": "silverblue-x86_64-44.20261222.0-44.20261223.0",
+  "variant": "silverblue",
+  "arch": "x86_64",
+  "old_version": "44.20261222.0",
+  "new_version": "44.20261223.0",
+  "summary": "libopenmpt security fix and Flatpak portal service bug fix.",
+  "fetched_at": "2026-12-23T01:54:15.416772+00:00",
+  "changes": [
+    {
+      "type": "upgrade",
+      "package": "libopenmpt",
+      "url": "https://packages.fedoraproject.org/pkgs/libopenmpt/",
+      "source_package": "libopenmpt",
+      "from": "0.8.10-1.fc44",
+      "to": "0.8.11-1.fc44",
+      "security": true,
+      "update_type": "security",
+      "severity": "low",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-a9cff75bc7",
+      "description": "C/C++ library to decode tracker music module (MOD) files",
+      "note": "Update from 0.8.10 to 0.8.11 for security fixes and bug fixes:\nhttps://lib.openmpt.org/libopenmpt/2026/12/20/security-updates-0.8.11-0.7.23-0.6.32-0.5.45-0.4.57/"
+    },
+    {
+      "type": "upgrade",
+      "package": "xdg-desktop-portal",
+      "url": "https://packages.fedoraproject.org/pkgs/xdg-desktop-portal/",
+      "source_package": "xdg-desktop-portal",
+      "from": "1.22.1-1.fc44",
+      "to": "1.22.2-1.fc44",
+      "security": false,
+      "update_type": "bugfix",
+      "severity": "unspecified",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-88be4a042d",
+      "description": "Portal frontend service to flatpak",
+      "note": "xdg-desktop-portal 1.22.1 bugfix update."
+    }
+  ]
+}

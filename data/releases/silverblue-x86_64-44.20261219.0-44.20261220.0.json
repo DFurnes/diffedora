@@ -1,0 +1,71 @@
+{
+  "id": "silverblue-x86_64-44.20261219.0-44.20261220.0",
+  "variant": "silverblue",
+  "arch": "x86_64",
+  "old_version": "44.20261219.0",
+  "new_version": "44.20261220.0",
+  "summary": "MS Word converter security fix, passt VM networking bug fixes, and Samsung/Xerox printer driver fix.",
+  "fetched_at": "2026-12-20T01:34:48.280756+00:00",
+  "changes": [
+    {
+      "type": "upgrade",
+      "package": "antiword",
+      "url": "https://packages.fedoraproject.org/pkgs/antiword/",
+      "source_package": "antiword",
+      "from": "0.37-44.fc44",
+      "to": "0.38.2-2.fc44",
+      "security": true,
+      "update_type": "security",
+      "severity": "low",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-e76c657b21",
+      "description": "MS Word to ASCII/Postscript converter",
+      "note": "Review the license tag\n\n----\n\nLink with the Fedora linker flags"
+    },
+    {
+      "type": "upgrade",
+      "package": "passt",
+      "url": "https://packages.fedoraproject.org/pkgs/passt/",
+      "source_package": "passt",
+      "from": "0^20261002.gcba3570-1.fc44",
+      "to": "0^20261204.ga39d958-1.fc44",
+      "security": false,
+      "update_type": "bugfix",
+      "severity": "medium",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-4b2e2fd2d3",
+      "description": "User-mode networking daemons for virtual machines and namespaces",
+      "note": "- Configuration support for generic DHCP and DHCPv6 options, https://bugs.passt.top/show_bug.cgi?id=192\n- rollback on runtime port forwarding configuration failures, which are now reported by pesto(1)\n- added --pass-fds option to skip closing file descriptors, https://bugs.passt.top/show_bug.cgi?id=204\n- fix possible crash in specific outbound UDP traffic patterns with unreachable peers, https://bugzilla.redhat.com/show_bug.cgi?id=2529245\n - -t auto and -u auto forward again ephemeral ports, https://bugs.passt.top/show_bug.cgi?id=219, https://github.com/kubernetes-sigs/kind/issues/4293\n- multi-iovec packets from vhost-user guest are properly supported\n- all routes returned by kernel via netlink are now copied, using a significantly faster approach, https://bugs.passt.top/show_bug.cgi?id=221\n- changes to /etc/resolv.conf are now followed at runtime, https://github.com/podman-container-tools/podman/issues/29130\n- inbound FIN and data segments, also out of order, coming before the connection is established, are now handled properly, https://bugs.passt.top/show_bug.cgi?id=226\n- fix default gateway selection for multipath routes, https://bugs.passt.top/show_bug.cgi?id=230\n- bound UDP source ports for outbound sockets are not shared with other processes anymore, but can be shared with our own inbound sockets, https://bugs.passt.top/show_bug.cgi?id=223\n- fix retransmission of SYN / SYN,ACK on handshake timeout, https://bugs.passt.top/show_bug.cgi?id=229\n- fix possible loop in UDP socket error handling, https://bugs.passt.top/show_bug.cgi?id=228\n- fix DHCP support when host has IPv4 routes with IPv6 gateways, https://bugs.passt.top/show_bug.cgi?id=231\n- for multipath routes, only consider gateway from selected template interface, https://bugs.passt.top/show_bug.cgi?id=232\n- avoid double SELinux policy rebuild by updating legacy /var/run path to /run path in file contexts, https://bugzilla.redhat.com/show_bug.cgi?id=2587559"
+    },
+    {
+      "type": "upgrade",
+      "package": "passt-selinux",
+      "url": "https://packages.fedoraproject.org/pkgs/passt/passt-selinux/",
+      "source_package": "passt",
+      "from": "0^20261002.gcba3570-1.fc44",
+      "to": "0^20261204.ga39d958-1.fc44",
+      "security": false,
+      "update_type": "bugfix",
+      "severity": "medium",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-4b2e2fd2d3",
+      "description": "SELinux support for passt and pasta",
+      "note": "- Configuration support for generic DHCP and DHCPv6 options, https://bugs.passt.top/show_bug.cgi?id=192\n- rollback on runtime port forwarding configuration failures, which are now reported by pesto(1)\n- added --pass-fds option to skip closing file descriptors, https://bugs.passt.top/show_bug.cgi?id=204\n- fix possible crash in specific outbound UDP traffic patterns with unreachable peers, https://bugzilla.redhat.com/show_bug.cgi?id=2529245\n - -t auto and -u auto forward again ephemeral ports, https://bugs.passt.top/show_bug.cgi?id=219, https://github.com/kubernetes-sigs/kind/issues/4293\n- multi-iovec packets from vhost-user guest are properly supported\n- all routes returned by kernel via netlink are now copied, using a significantly faster approach, https://bugs.passt.top/show_bug.cgi?id=221\n- changes to /etc/resolv.conf are now followed at runtime, https://github.com/podman-container-tools/podman/issues/29130\n- inbound FIN and data segments, also out of order, coming before the connection is established, are now handled properly, https://bugs.passt.top/show_bug.cgi?id=226\n- fix default gateway selection for multipath routes, https://bugs.passt.top/show_bug.cgi?id=230\n- bound UDP source ports for outbound sockets are not shared with other processes anymore, but can be shared with our own inbound sockets, https://bugs.passt.top/show_bug.cgi?id=223\n- fix retransmission of SYN / SYN,ACK on handshake timeout, https://bugs.passt.top/show_bug.cgi?id=229\n- fix possible loop in UDP socket error handling, https://bugs.passt.top/show_bug.cgi?id=228\n- fix DHCP support when host has IPv4 routes with IPv6 gateways, https://bugs.passt.top/show_bug.cgi?id=231\n- for multipath routes, only consider gateway from selected template interface, https://bugs.passt.top/show_bug.cgi?id=232\n- avoid double SELinux policy rebuild by updating legacy /var/run path to /run path in file contexts, https://bugzilla.redhat.com/show_bug.cgi?id=2587559"
+    },
+    {
+      "type": "upgrade",
+      "package": "splix",
+      "url": "https://packages.fedoraproject.org/pkgs/splix/",
+      "source_package": "splix",
+      "from": "2.0.1-8.fc44",
+      "to": "2.0.1-10.fc44",
+      "security": false,
+      "update_type": "bugfix",
+      "severity": "unspecified",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-8db646b487",
+      "description": "Driver for QPDL/SPL2 printers (Samsung and several Xerox printers)",
+      "note": "read full raster lines, because cupsRasterReadPixels() rejects\n\n  partial line reads since CUPS 2.4.21"
+    }
+  ]
+}

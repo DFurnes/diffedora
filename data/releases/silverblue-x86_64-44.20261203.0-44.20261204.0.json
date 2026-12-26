@@ -1,0 +1,71 @@
+{
+  "id": "silverblue-x86_64-44.20261203.0-44.20261204.0",
+  "variant": "silverblue",
+  "arch": "x86_64",
+  "old_version": "44.20261203.0",
+  "new_version": "44.20261204.0",
+  "summary": "GnuPG Made Easy security fix (CVE-2026-129975), librepo signature download bug fix, and distribution GPG keys update.",
+  "fetched_at": "2026-12-04T08:48:32.106736+00:00",
+  "changes": [
+    {
+      "type": "upgrade",
+      "package": "distribution-gpg-keys",
+      "url": "https://packages.fedoraproject.org/pkgs/distribution-gpg-keys/",
+      "source_package": "distribution-gpg-keys",
+      "from": "1.123-1.fc44",
+      "to": "1.124-1.fc44",
+      "security": false,
+      "update_type": "enhancement",
+      "severity": "unspecified",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-cf3d8129ff",
+      "description": "GPG keys of various Linux distributions",
+      "note": "update copr keys\nupdate suse keys"
+    },
+    {
+      "type": "upgrade",
+      "package": "gpgme",
+      "url": "https://packages.fedoraproject.org/pkgs/gpgme/",
+      "source_package": "gpgme",
+      "from": "2.0.1-5.fc44",
+      "to": "2.0.1-6.fc44",
+      "security": true,
+      "update_type": "security",
+      "severity": "high",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-8c43d2932a",
+      "description": "GnuPG Made Easy - high level crypto API",
+      "note": "- fixes CVE-2026-129975: double free in read_status() via crafted signature"
+    },
+    {
+      "type": "upgrade",
+      "package": "gpgmepp",
+      "url": "https://packages.fedoraproject.org/pkgs/gpgmepp/",
+      "source_package": "gpgmepp",
+      "from": "2.0.1-5.fc44",
+      "to": "2.0.1-6.fc44",
+      "security": false,
+      "update_type": null,
+      "severity": null,
+      "cves": null,
+      "bodhi_url": null,
+      "description": "C++ bindings/wrapper for GPGME",
+      "note": null
+    },
+    {
+      "type": "upgrade",
+      "package": "librepo",
+      "url": "https://packages.fedoraproject.org/pkgs/librepo/",
+      "source_package": "librepo",
+      "from": "1.22.0-1.fc44",
+      "to": "1.22.1-1.fc44",
+      "security": false,
+      "update_type": "bugfix",
+      "severity": "unspecified",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-db9482e336",
+      "description": "Repository metadata downloading library",
+      "note": "This update makes downloading a repository signature uncached, the same as we already download the repository metadata file. This should decrease a probability that the signature won't match the metadata file."
+    }
+  ]
+}
