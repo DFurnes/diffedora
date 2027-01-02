@@ -1,0 +1,71 @@
+{
+  "id": "silverblue-x86_64-44.20261230.0-44.20261231.0",
+  "variant": "silverblue",
+  "arch": "x86_64",
+  "old_version": "44.20261230.0",
+  "new_version": "44.20261231.0",
+  "summary": "passt networking daemon bug fixes: UDP checksums, multicast, TCP busyloop, and crash fixes.",
+  "fetched_at": "2026-12-31T03:17:27.648033+00:00",
+  "changes": [
+    {
+      "type": "upgrade",
+      "package": "7zip",
+      "url": "https://packages.fedoraproject.org/pkgs/7zip/",
+      "source_package": "7zip",
+      "from": "26.06-1.fc44",
+      "to": "26.07-1.fc44",
+      "security": false,
+      "update_type": "unspecified",
+      "severity": "unspecified",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-9750d08c52",
+      "description": "A file archiver",
+      "note": "7zip 26.07 for fedora 44/45 and EPEL 9/10"
+    },
+    {
+      "type": "upgrade",
+      "package": "passt",
+      "url": "https://packages.fedoraproject.org/pkgs/passt/",
+      "source_package": "passt",
+      "from": "0^20261204.ga39d958-1.fc44",
+      "to": "0^20261223.g4f22a85-1.fc44",
+      "security": false,
+      "update_type": "bugfix",
+      "severity": "medium",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-73356a395a",
+      "description": "User-mode networking daemons for virtual machines and namespaces",
+      "note": "- support for configuration of multiple addresses: https://bugs.passt.top/show_bug.cgi?id=47\n- actual fix for possible crash in specific outbound UDP traffic patterns with unreachable peers: https://bugzilla.redhat.com/show_bug.cgi?id=2529245\n- fix UDP checksum on IPv6 when calculation yields zero: https://bugs.passt.top/show_bug.cgi?id=238\n- fix regression with UDP outbound flows to multicast or broadcast destinations: https://bugs.passt.top/show_bug.cgi?id=235\n- fix possible busyloop with slow TCP receiver on spliced path: https://bugs.passt.top/show_bug.cgi?id=237\n- fix handling of multipath routes read from host configuration: https://bugs.passt.top/show_bug.cgi?id=109\n- terminate full process tree for pasta's spawned command when pasta exits: https://bugs.passt.top/show_bug.cgi?id=225"
+    },
+    {
+      "type": "upgrade",
+      "package": "passt-selinux",
+      "url": "https://packages.fedoraproject.org/pkgs/passt/passt-selinux/",
+      "source_package": "passt",
+      "from": "0^20261204.ga39d958-1.fc44",
+      "to": "0^20261223.g4f22a85-1.fc44",
+      "security": false,
+      "update_type": "bugfix",
+      "severity": "medium",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-73356a395a",
+      "description": "SELinux support for passt and pasta",
+      "note": "- support for configuration of multiple addresses: https://bugs.passt.top/show_bug.cgi?id=47\n- actual fix for possible crash in specific outbound UDP traffic patterns with unreachable peers: https://bugzilla.redhat.com/show_bug.cgi?id=2529245\n- fix UDP checksum on IPv6 when calculation yields zero: https://bugs.passt.top/show_bug.cgi?id=238\n- fix regression with UDP outbound flows to multicast or broadcast destinations: https://bugs.passt.top/show_bug.cgi?id=235\n- fix possible busyloop with slow TCP receiver on spliced path: https://bugs.passt.top/show_bug.cgi?id=237\n- fix handling of multipath routes read from host configuration: https://bugs.passt.top/show_bug.cgi?id=109\n- terminate full process tree for pasta's spawned command when pasta exits: https://bugs.passt.top/show_bug.cgi?id=225"
+    },
+    {
+      "type": "upgrade",
+      "package": "zlib-ng-compat",
+      "url": "https://packages.fedoraproject.org/pkgs/zlib-ng/zlib-ng-compat/",
+      "source_package": "zlib-ng",
+      "from": "2.3.3-3.fc44",
+      "to": "2.3.3-4.fc44",
+      "security": false,
+      "update_type": "unspecified",
+      "severity": "unspecified",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-fd84ce116f",
+      "description": "Zlib implementation provided by zlib-ng",
+      "note": "Fix FTBFS due to a test failure"
+    }
+  ]
+}

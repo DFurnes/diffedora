@@ -1,0 +1,26 @@
+{
+  "id": "silverblue-x86_64-44.20270101.0-44.20270102.0",
+  "variant": "silverblue",
+  "arch": "x86_64",
+  "old_version": "44.20270101.0",
+  "new_version": "44.20270102.0",
+  "summary": "Device-mapper Persistent Data Tools bug fix update.",
+  "fetched_at": "2027-01-02T04:15:28.232474+00:00",
+  "changes": [
+    {
+      "type": "upgrade",
+      "package": "device-mapper-persistent-data",
+      "url": "https://packages.fedoraproject.org/pkgs/device-mapper-persistent-data/",
+      "source_package": "device-mapper-persistent-data",
+      "from": "1.3.4-1.fc44",
+      "to": "1.3.5-1.fc44",
+      "security": false,
+      "update_type": "bugfix",
+      "severity": "unspecified",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-7e4e90490b",
+      "description": "Device-mapper Persistent Data Tools",
+      "note": "Update to version 1.3.5"
+    }
+  ]
+}

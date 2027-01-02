@@ -1,0 +1,26 @@
+{
+  "id": "silverblue-x86_64-44.20261226.0-44.20261227.0",
+  "variant": "silverblue",
+  "arch": "x86_64",
+  "old_version": "44.20261226.0",
+  "new_version": "44.20261227.0",
+  "summary": "liblerc (raster compression library) bug fix update.",
+  "fetched_at": "2026-12-27T03:40:03.790325+00:00",
+  "changes": [
+    {
+      "type": "upgrade",
+      "package": "liblerc",
+      "url": "https://packages.fedoraproject.org/pkgs/liblerc/",
+      "source_package": "liblerc",
+      "from": "4.3.0-1.fc44",
+      "to": "4.3.1-1.fc44",
+      "security": false,
+      "update_type": "bugfix",
+      "severity": "unspecified",
+      "cves": null,
+      "bodhi_url": "https://bodhi.fedoraproject.org/updates/FEDORA-2026-2361efee42",
+      "description": "Library for Limited Error Raster Compression",
+      "note": "Update to liblerc-4.3.1."
+    }
+  ]
+}
